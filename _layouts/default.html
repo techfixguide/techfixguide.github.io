@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} | TechFixGuide</title><meta name="description" content="{{ page.description }}">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.65 system-ui,'Segoe UI',sans-serif;color:#1c2b2a;background:#fbfaf6}
+a{color:#0b6257}.w{max-width:1040px;margin:auto;padding:0 22px}header{border-bottom:1px solid #dcdcd0;background:#fff}
+header .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:800;font-size:20px;text-decoration:none;color:#12332f}nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{text-decoration:none;color:#1c2b2a;padding:6px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:#e39a2d}h1{font-size:clamp(32px,5vw,50px);line-height:1.12;margin:0 0 16px}h2{font-size:27px;line-height:1.25;margin:0 0 12px}h3{margin:0 0 8px;font-size:20px}
+.hero{background:#12332f;color:#f3f4ec;padding:76px 0}.hero h1{max-width:18ch}.hero p{max-width:56ch;font-size:19px;margin:0 0 26px}.btn{display:inline-block;background:#e39a2d;color:#1d1705;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:6px;margin:0 12px 8px 0}.hero .alt{background:none;color:#fff;border:1px solid #8fb0aa}
+section{padding:52px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}.grid>div{border-top:3px solid #0b6257;padding-top:16px}.read{max-width:760px}article{padding:32px 0;border-top:1px solid #dcdcd0}li{margin-bottom:7px}
+.tint{background:#eef1e6}.note{background:#eef1e6;padding:14px 18px;border-radius:6px}footer{background:#12332f;color:#d5dfdb;padding:32px 0;font-size:15px}footer a{color:#fff;margin-right:18px}
+</style></head><body>
+<header><div class="w"><a class="brand" href="/index.html">TechFixGuide</a><nav aria-label="Main"><a href="/index.html"{% if page.nav == "home" %} aria-current="page"{% endif %}>Home</a><a href="/blog.html"{% if page.nav == "blog" %} aria-current="page"{% endif %}>Blog</a><a href="/about.html"{% if page.nav == "about" %} aria-current="page"{% endif %}>About Us</a><a href="/contact.html"{% if page.nav == "contact" %} aria-current="page"{% endif %}>Contact Us</a></nav></div></header>
+<main>
+{{ content }}
+</main>
+<footer><div class="w"><p><a href="/index.html">Home</a><a href="/blog.html">Blog</a><a href="/about.html">About Us</a><a href="/contact.html">Contact Us</a></p><p>TechFixGuide is an independent site. It is not affiliated with Microsoft, iolo or any PC software company.</p></div></footer>
+</body></html>
