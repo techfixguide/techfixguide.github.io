@@ -1,0 +1,9 @@
+title: TechFixGuide
+permalink: /blog/:title.html
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      nav: blog
