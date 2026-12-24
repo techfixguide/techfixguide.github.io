@@ -1,0 +1,12 @@
+---
+layout: default
+nav: blog
+title: Blog
+description: Guides on Windows startup, storage, safe downloads and PC software problems.
+---
+<section><div class="w read"><h1>PC care guides</h1><p>Jump to: <a href="#startup">Startup</a> · <a href="#space">Storage</a> · <a href="#downloads">Safe downloads</a>{% if site.posts.size > 0 %} · <a href="#more">System Mechanic guides</a>{% endif %}</p>
+<article id="startup"><h2>How to speed up Windows startup</h2><p>Many apps add themselves to startup. Turning one off does not uninstall it; it just stops opening by itself.</p><ol><li>Press Ctrl + Shift + Esc to open Task Manager.</li><li>Open the Startup apps tab.</li><li>Select an app you don't need right away and choose Disable.</li><li>Restart the PC and compare.</li></ol><p>Leave security software on, and anything you don't recognise until you have looked it up.</p></article>
+<article id="space"><h2>How to free up disk space safely</h2><ol><li>Open Settings, then System, then Storage.</li><li>Open Temporary files and wait for the scan.</li><li>Read each item before ticking it. Check the Downloads folder first, because it may hold files you want.</li><li>Choose Remove files.</li></ol><p>Storage Sense, on the same screen, can repeat this cleanup automatically.</p></article>
+<article id="downloads"><h2>How to check a download before opening it</h2><ul><li>Get software from its maker's own website or the Microsoft Store.</li><li>Read the web address closely for extra words or odd spelling.</li><li>Right-click the file and scan it with your security software.</li><li>Be wary of pop-ups that say your PC is infected and show a phone number. Close them and don't call.</li></ul></article>
+{% if site.posts.size > 0 %}<article id="more"><h2>System Mechanic guides</h2><p>Independent troubleshooting guides. We are not iolo and do not provide its official support.</p><ul>{% for p in site.posts %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul></article>{% endif %}
+<p>Still stuck? See the <a href="/contact.html">contact page</a>, or go back to the <a href="/index.html">home page</a>.</p></div></section>
